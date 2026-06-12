@@ -1,0 +1,189 @@
+*  {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(245, 202, 35);
+}
+
+
+
+.crab {
+    position: relative;
+}
+
+.body-crab {
+    width: 600px;
+    background-color: rgb(186, 22, 29);
+    height: 400px;
+    border-radius: 0 0 200px 200px;
+    position: absolute;
+    top: 300px;
+    left: 400px;
+    z-index: 2;
+
+}
+
+.hand1 {
+    width: 120px;
+    height: 120px;
+    background-color: red;
+    border-radius: 50%;
+    position: absolute;
+    top: 120px;
+    left: 270px;
+    z-index: 3;
+
+    
+}
+
+.hand2 {
+    width: 120px;
+    height: 120px;
+    background-color: red;
+    border-radius: 50%;
+    position: absolute;
+    top: 120px;
+    left: 1020px;   
+    z-index: 3;
+}
+
+.arm1 {
+    width: 30px;
+    height: 200px;
+    background-color: rgb(186, 22, 29);
+    position: absolute;
+    top: 200px;
+    left: 370px;
+    transform: rotate(-30deg);
+
+}
+
+.arm2 {
+    width: 30px;
+    height: 200px;
+    background-color: rgb(186, 22, 29);
+    position: absolute;
+    top: 200px;
+    left: 1000px;
+    transform: rotate(30deg);
+}
+
+
+.hand-breaker1 {
+
+    width: 120px;
+    height: 10px;
+    background-color: rgb(245, 202, 35);
+    position: absolute;
+    top: 170px;
+    left: 270px;
+    z-index: 5;
+    transform: rotate(80deg);
+
+}
+
+
+.hand-breaker2 {
+    width: 120px;
+    height: 10px;
+    background-color: rgb(245, 202, 35);
+    position: absolute;
+    top: 170px;
+    left: 1020px;
+    z-index: 5;
+    transform: rotate(280deg);
+}
+
+.eye1 {
+    background-color: rgb(0, 0, 0);
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    position: absolute;
+    top: 150px;
+    left: 480px;
+    border: 30px solid white;
+}
+
+.eye2 {
+    background-color: rgb(0, 0, 0);
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    position: absolute;
+    top: 150px;
+    left: 780px;
+    border: 30px solid white;
+}
+
+.leg1 {
+    height: 100px;
+    width: 30px;
+    background-color: rgb(186, 22, 29);
+    position: absolute;
+    top: 650px;
+    left: 580px;
+}
+
+.leg2 {
+    height: 100px;
+    width: 30px;
+    background-color: rgb(186, 22, 29);
+    position: absolute;
+    top: 630px;
+    left: 500px;
+}
+
+.leg3 {
+    height: 100px;
+    width: 30px;
+    background-color: rgb(186, 22, 29);
+    position: absolute;
+    top: 610px;
+    left: 650px;
+}
+
+.leg4 {
+    height: 100px;
+    width: 30px;
+    background-color: rgb(186, 22, 29);
+    position: absolute;
+    top: 610px;
+    right: 750px;
+}
+
+.leg5 {
+    height: 100px;
+    width: 30px;
+    background-color: rgb(186, 22, 29);
+    position: absolute;
+    top: 630px;
+    right: 620px;
+
+}
+
+.leg6 {
+    height: 100px;
+    width: 30px;
+    background-color: rgb(186, 22, 29);
+    position: absolute;
+    top: 650px;
+    right: 700px;
+}
+
+.mouth {
+
+    width: 50px;
+    height: 50px;
+    border-bottom: 10px solid black;
+    border-radius: 50%;
+    position: absolute;
+    top: 370px;
+    left: 680px;
+    z-index: 4;
+
+}
